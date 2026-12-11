@@ -57,7 +57,7 @@ Project From freeCodeCamp.org
 
 ```
 - Traffic analytics with GoAccess and Nginx logs
-- Real-time system resource monitoring and process tracking using Btop
+- Real-time system resource monitoring and process tracking using **Btop**
 - Traffic anomaly detection and outlier IP banning using UFW firewall rules
 - Backend API load testing and performance benchmarking using locust
 - Disk usage analysis with NCDU and systemd journal storage restriction
