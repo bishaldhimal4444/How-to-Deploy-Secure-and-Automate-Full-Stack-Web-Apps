@@ -57,9 +57,12 @@ Project From freeCodeCamp.org
 
 ```
 - Traffic analytics with GoAccess and Nginx logs
-- Real-time system resource monitoring and process tracking using **Btop**
+- Real-time system resource monitoring and process tracking using Btop
 - Traffic anomaly detection and outlier IP banning using UFW firewall rules
 - Backend API load testing and performance benchmarking using locust
 - Disk usage analysis with NCDU and systemd journal storage restriction
 - Log retention policy updates and automated monthly system cleanup scripts
 ```
+**GoAccess:** An open-source, real-time web server log analyzer used to monitor website traffic, visitor IP addresses, HTTP response codes, frequently accessed URLs, and suspicious traffic patterns from Nginx or Apache access logs.
+
+**Btop:** An interactive, terminal-based Linux system monitoring tool used to monitor CPU, RAM, disk, network utilization, and running processes in real time for system performance analysis and troubleshooting.
